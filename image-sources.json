@@ -1,7 +1,11 @@
 [
   {"file":"assets/gasolcor-logo.png","original":"https://www.gasolcor.es/images/inicio02.jpg","kind":"cliente","source":"Recorte del wordmark publicado en la cabecera de la web oficial anterior","originalWidth":629},
-  {"file":"assets/almacen.jpg","original":"https://www.gasolcor.es/images/banda01.jpg","kind":"cliente","source":"Web oficial de Gasolcor","originalWidth":175},
-  {"file":"assets/vehiculo.jpg","original":"https://www.gasolcor.es/images/banda05.jpg","kind":"cliente","source":"Web oficial de Gasolcor","originalWidth":175},
-  {"file":"assets/taller.jpg","original":"https://www.gasolcor.es/images/banda04.jpg","kind":"cliente","source":"Web oficial de Gasolcor","originalWidth":175},
-  {"file":"assets/tienda.jpg","original":"https://www.gasolcor.es/images/SNC00036.jpg","kind":"cliente","source":"Web oficial de Gasolcor","originalWidth":175}
+  {"file":"assets/gasolcor-soldadura.webp","original":"https://www.pexels.com/photo/person-using-a-welding-machine-3444972/","kind":"referencia-sectorial","source":"Pexels · soldadura profesional","originalWidth":2400},
+  {"file":"assets/gasolcor-gases.webp","original":"https://www.pexels.com/photo/metal-pippings-with-pressure-gauge-372796/","kind":"referencia-sectorial","source":"Pexels · conducción y manómetros","originalWidth":2400},
+  {"file":"assets/gasolcor-epis.webp","original":"https://www.pexels.com/photo/helmet-and-an-electric-angle-grinder-10290627/","kind":"referencia-sectorial","source":"Pexels · protección y equipo","originalWidth":2400},
+  {"file":"assets/gasolcor-herramientas.webp","original":"https://www.pexels.com/photo/flat-lay-photography-of-hand-tools-1029243/","kind":"referencia-sectorial","source":"Pexels · herramienta","originalWidth":2400},
+  {"file":"assets/almacen.jpg","original":"https://www.gasolcor.es/images/banda01.jpg","kind":"cliente-archivo","source":"Web oficial anterior de Gasolcor","originalWidth":175},
+  {"file":"assets/vehiculo.jpg","original":"https://www.gasolcor.es/images/banda05.jpg","kind":"cliente-archivo","source":"Web oficial anterior de Gasolcor","originalWidth":175},
+  {"file":"assets/taller.jpg","original":"https://www.gasolcor.es/images/banda04.jpg","kind":"cliente-archivo","source":"Web oficial anterior de Gasolcor","originalWidth":175},
+  {"file":"assets/tienda.jpg","original":"https://www.gasolcor.es/images/SNC00036.jpg","kind":"cliente-archivo","source":"Web oficial anterior de Gasolcor","originalWidth":175}
 ]
