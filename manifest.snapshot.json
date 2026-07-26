@@ -1,0 +1,61 @@
+{
+  "slug": "gasolcor",
+  "variant": "industrial",
+  "identity": {
+    "name": "Gasolcor",
+    "legalName": "Gasolcor",
+    "sector": "Suministros industriales",
+    "location": "Jerez de la Frontera",
+    "logo": "assets/gasolcor-logo.png"
+  },
+  "contact": {
+    "phoneDisplay": "956 143 862",
+    "phoneHref": "+34956143862",
+    "email": "info@gasolcor.es",
+    "address": "Polígono El Portal · C/ El Torcal, 3 · Nave 30 · 11408 Jerez de la Frontera (Cádiz)",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pol%C3%ADgono+El+Portal+Calle+El+Torcal+3+Nave+30+11408+Jerez+de+la+Frontera"
+  },
+  "services": [
+    {
+      "title": "Gases industriales",
+      "description": "Gases industriales y gases puros para aplicaciones profesionales."
+    },
+    {
+      "title": "Soldadura y corte",
+      "description": "Equipos para soldadura y corte de metales, sopletes y complementos para llama."
+    },
+    {
+      "title": "Consumibles",
+      "description": "Consumibles de soldadura para el trabajo diario en taller e industria."
+    },
+    {
+      "title": "Protección laboral",
+      "description": "Equipos de protección individual para entornos profesionales."
+    },
+    {
+      "title": "Maquinaria industrial",
+      "description": "Maquinaria para corte y deformación de chapa: cizallas, plegadoras, punzonadoras, sierras de cinta y curvadoras."
+    },
+    {
+      "title": "Herramienta profesional",
+      "description": "Herramientas manuales orientadas a profesionales."
+    }
+  ],
+  "images": [],
+  "palette": {
+    "primary": "#121820",
+    "accent": "#e3222a",
+    "background": "#f2f1ed",
+    "surface": "#ffffff",
+    "text": "#121820"
+  },
+  "copy": {
+    "eyebrow": "Suministros industriales · Jerez",
+    "headline": "Gases, soldadura y maquinaria para el trabajo industrial",
+    "intro": "Suministros para profesionales: gases industriales, equipos y consumibles de soldadura, protección laboral, maquinaria y herramienta.",
+    "aboutTitle": "Todo lo esencial para taller e industria",
+    "aboutText": "Gasolcor reúne en Jerez de la Frontera distintas familias de suministro industrial, desde gases y soldadura hasta maquinaria para trabajar chapa, EPIs y herramienta profesional.",
+    "ctaTitle": "Consulta disponibilidad o solicita información",
+    "ctaText": "Contacta directamente por teléfono o correo electrónico para realizar tu consulta."
+  }
+}
